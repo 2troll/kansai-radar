@@ -7,7 +7,7 @@
       "contact": "",
       "description": "Summer comes early with three fireworks happening back to back – one even has an extra drone show. Here are the details",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "019bff1f6a8370f2",
       "lat": null,
       "lng": null,
@@ -80,7 +80,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-23T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "0277fe285264df3d",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -89,7 +89,9 @@
         "language_exchange",
         "nightlife"
       ],
-      "notified": {},
+      "notified": {
+        "day_before": true
+      },
       "price": "unknown",
       "score": 6.0,
       "source": "wixevents",
@@ -151,7 +153,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2026-12-22T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "0e937a91dd760c96",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -181,7 +183,7 @@
       "contact": "",
       "description": "Enjoy Kyoto's iconic summer float parades in comfort: seats from ¥6,000, with upper tiers offering English live commentary",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "0e983401d6ac2cbe",
       "lat": null,
       "lng": null,
@@ -397,7 +399,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-30T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "15b705c769bcfb9c",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -468,7 +470,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2026-12-27T11:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "18ffb294015735a6",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -539,7 +541,7 @@
       "contact": "",
       "description": "Christmas is coming! 🎄🎅 This party is for single attendees only.\nThis event is for singles only and focuses on friendly international exchange.\nCelebrate Christmas Eve with friends from all around the world!",
       "end_dt": "2026-12-24T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "203cf575e1510b36",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -610,7 +612,7 @@
       "contact": "",
       "description": "Looking for a fun place in Kyoto to celebrate the end of the year and meet new people?\nLet's wrap up the year with good vibes, great conversations, and new connections! 🥳",
       "end_dt": "2026-12-31T11:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "2579ba646268676c",
       "lat": 34.9899106,
       "lng": 135.7649115,
@@ -681,7 +683,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-04T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "296c0f96eb4855de",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -751,7 +753,7 @@
       "contact": "",
       "description": "🤩 2026 Bonankai International Party in Osaka! 🍾\nHave you ever experienced a Bonenkai? It’s a traditional Japanese gathering where people come together to shake off the past year’s hardships and enjoy Japanese culture. 🍻\nFeel free to come by yourself!",
       "end_dt": "2026-12-30T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "2a2e649515a9b325",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -824,7 +826,7 @@
       "contact": "",
       "description": "Enjoy New Year Countdown International Party Together🍸🍾🎉\n**大阪で気軽に国際交流新年カウントダウンイベントに参加しよう！**🎉🍾🍸 Let’s welcome the new year together at one of Osaka’s most friendly international gatherings.\nIf you want to enjoy your New Year’s Eve to the fullest, meet people from many countries,",
       "end_dt": "2026-12-31T15:20:00.759000+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "2d5b572c883ea66a",
       "lat": 34.6797973,
       "lng": 135.503704,
@@ -896,7 +898,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-28T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "2f089b32fa4b13de",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -968,7 +970,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-21T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "326ad801f92aea97",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -1042,7 +1044,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-25T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "34a005dcdd703eba",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -1114,7 +1116,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-22T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "3fe6975a072674d3",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -1187,7 +1189,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-13T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "486a6b8c3731fc23",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -1216,7 +1218,7 @@
       "contact": "",
       "description": "Skip the crowds and the waiting – get the best views of the thrilling procession this September with seats from ¥3,300",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "4a856dcaa08f9ec3",
       "lat": null,
       "lng": null,
@@ -1288,7 +1290,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2026-12-28T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "4eddb1f6b08e6f2c",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -1359,7 +1361,7 @@
       "contact": "",
       "description": "Looking for a fun international party in Osaka to celebrate the New Year and meet people from around the world? 🇯🇵🌏\nJoin our International Exchange Party, a friendly and relaxed meetup where you can connect, have fun, and make new friends — solo attendees welcome!",
       "end_dt": "2027-01-02T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "559baf72ff3156a0",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -1388,7 +1390,7 @@
       "contact": "",
       "description": "Umeda Yukata Festival runs for three weeks in July, but don’t miss the street party at Umekita Plaza on July 10 and 11",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "55ceb1cf6d8bb36f",
       "lat": null,
       "lng": null,
@@ -1532,7 +1534,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
       "end_dt": "2026-12-26T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "5c997b6e0fc6f5a6",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -1603,7 +1605,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-05T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "5db946f862dff06c",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -1673,7 +1675,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-12T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "64ec475db2a66862",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -1701,7 +1703,7 @@
       "contact": "",
       "description": "The newly increased accommodation tax in Kyoto went into effect on March 1, making it the highest tourist tax in Japan",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "6b3f2f627822f165",
       "lat": null,
       "lng": null,
@@ -1731,7 +1733,7 @@
       "contact": "",
       "description": "What’s on in Kyoto this year: geisha dance festival, immersive art in a plum garden, rare temple openings, exhibitions and more",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "6c1b9f13ced07689",
       "lat": null,
       "lng": null,
@@ -1753,80 +1755,6 @@
       "title": "8 best art and cultural events to look forward to in Kyoto in 2026",
       "url": "https://www.timeout.com/osaka/things-to-do/best-art-and-cultural-events-in-kyoto-to-look-forward-to-in-2026",
       "venue": ""
-    },
-    "7299288930ac655d": {
-      "address": {
-        "city": "大阪市",
-        "country": "JP",
-        "countryFullname": "日本",
-        "formattedAddress": "Japan, 〒542-0071 Osaka, Chuo Ward, Dōtonbori, 2-chōme−3−２９ ニュージャパン角ビル 6F",
-        "geocode": {
-          "latitude": 34.6685723,
-          "longitude": 135.4992319
-        },
-        "postalCode": "542-0071",
-        "streetAddress": {
-          "apt": "6f",
-          "name": "２丁目",
-          "number": "３"
-        },
-        "subdivision": "27",
-        "subdivisions": [
-          {
-            "code": "27",
-            "name": "大阪府",
-            "type": 1
-          },
-          {
-            "code": "大阪市",
-            "name": "大阪市",
-            "type": 3
-          },
-          {
-            "code": "中央区",
-            "name": "中央区",
-            "type": 4
-          },
-          {
-            "code": "２丁目",
-            "name": "２丁目",
-            "type": 5
-          },
-          {
-            "code": "JP",
-            "name": "日本",
-            "type": 6
-          }
-        ]
-      },
-      "attendee_count": 0,
-      "category": "language_exchange",
-      "contact": "",
-      "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
-      "end_dt": "2026-12-19T17:00:00+00:00",
-      "first_seen": "2026-12-20T05:38:05.809039",
-      "id": "7299288930ac655d",
-      "lat": 34.6685723,
-      "lng": 135.4992319,
-      "major": false,
-      "matched": [
-        "language_exchange",
-        "nightlife"
-      ],
-      "notified": {
-        "day_before": true
-      },
-      "price": "unknown",
-      "score": 6.0,
-      "source": "wixevents",
-      "start_dt": "2026-12-19T13:30:00+00:00",
-      "tags": [
-        "wixevents",
-        "international"
-      ],
-      "title": "🍻OSAKA Voyager🍸ALL U CAN DRINK🍺Hang out Night Club Friending Meetup Osaka 大阪 友達作り",
-      "url": "https://www.welcometokyoevents.com/events/osaka-voyager-all-u-can-drink-hang-out-night-club-friending-meetup-osaka-da-ban-you-da-zuori-2026-12-19-22-30",
-      "venue": "Osaka Voyager Stand ボヤジャースタンド"
     },
     "75cd7fd5605673aa": {
       "address": {
@@ -1878,7 +1806,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-24T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "75cd7fd5605673aa",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -1907,7 +1835,7 @@
       "contact": "",
       "description": "From global icons to boundary-pushing newcomers, this year’s edition turns the idea of the ‘edge’ into something vividly, urgently human",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "772e32320749e51b",
       "lat": null,
       "lng": null,
@@ -1979,7 +1907,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-10T11:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "851d0b0be25e8af8",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -2050,7 +1978,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
       "end_dt": "2027-01-09T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "88302be51e4d44cc",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -2265,7 +2193,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-11T12:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "8f6d2b33129b6b42",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -2335,7 +2263,7 @@
       "contact": "",
       "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
       "end_dt": "2026-12-26T12:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "992db56273470012",
       "lat": 34.9899106,
       "lng": 135.7649115,
@@ -2407,7 +2335,7 @@
       "contact": "",
       "description": "Christmas is here!🎅 — are you ready to enjoy the festive season?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2026-12-25T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "a36fd69fe6c45b77",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -2478,7 +2406,7 @@
       "contact": "",
       "description": "Looking for a fun and relaxed international meetup in Osaka to kick off the New Year?\nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks.",
       "end_dt": "2027-01-03T11:30:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "a3c6612afdb334df",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -2499,80 +2427,6 @@
       "title": "🎍 Osaka New Year's Solo Going International Party in Umeda 🍾FreeChoco🍬  国際交流イベント 大阪 梅田",
       "url": "https://www.welcometokyoevents.com/events/osaka-new-years-solo-going-international-party-in-umeda-freechoco-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-01-03-18-0",
       "venue": "HUB Umeda Chayamachi branch"
-    },
-    "a455f9b5da440d92": {
-      "address": {
-        "city": "渋谷区",
-        "country": "JP",
-        "countryFullname": "日本",
-        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
-        "geocode": {
-          "latitude": 34.9899106,
-          "longitude": 135.7649115
-        },
-        "postalCode": "150-0041",
-        "streetAddress": {
-          "apt": "",
-          "name": "２丁目",
-          "number": "１"
-        },
-        "subdivisions": [
-          {
-            "code": "東京都",
-            "name": "東京都",
-            "type": 1
-          },
-          {
-            "code": "渋谷区",
-            "name": "渋谷区",
-            "type": 3
-          },
-          {
-            "code": "",
-            "name": "",
-            "type": 4
-          },
-          {
-            "code": "２丁目",
-            "name": "２丁目",
-            "type": 5
-          },
-          {
-            "code": "JP",
-            "name": "日本",
-            "type": 6
-          }
-        ]
-      },
-      "attendee_count": 0,
-      "category": "language_exchange",
-      "contact": "",
-      "description": "Christmas is just around the corner! 🎄🎅\nJoin our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
-      "end_dt": "2026-12-19T12:00:00+00:00",
-      "first_seen": "2026-12-19T08:41:29.024587",
-      "id": "a455f9b5da440d92",
-      "lat": 34.9899106,
-      "lng": 135.7649115,
-      "major": false,
-      "matched": [
-        "language_exchange",
-        "nightlife"
-      ],
-      "notified": {
-        "day_before": true,
-        "intraday": true
-      },
-      "price": "unknown",
-      "score": 6.0,
-      "source": "wixevents",
-      "start_dt": "2026-12-19T09:30:00+00:00",
-      "tags": [
-        "wixevents",
-        "international"
-      ],
-      "title": "Kyoto 🎁🎄 Solo Friendly Christmas International Party 🍾 FreeChoco🍫 関西 国際交流会 in 京都",
-      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-christmas-international-party-freechoco-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2026-12-19-18-30",
-      "venue": "Kyoto Cheeky Pub House"
     },
     "a683fa70213a8123": {
       "address": {
@@ -2695,7 +2549,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-07T12:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "a6b6f4d0f0c318b2",
       "lat": 34.7067461,
       "lng": 135.4960837,
@@ -2766,7 +2620,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2027-01-15T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "aab03806eca964c5",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -2867,7 +2721,7 @@
       "contact": "",
       "description": "The vibrant colours along this iconic spring hiking trail will reach peak bloom from late April through Golden Week 2026",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "b3b18cf2cd594ee7",
       "lat": null,
       "lng": null,
@@ -3043,7 +2897,7 @@
       "contact": "",
       "description": "At Kyoto Kameoka Balloon Festival 2026, take a hot air balloon ride and enjoy a nighttime light-up amid cherry blossoms",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "bd5d58c8ca92ae21",
       "lat": null,
       "lng": null,
@@ -3188,7 +3042,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-06T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "c1a4c1241568a486",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -3260,7 +3114,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-31T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "c2120ab4e1a4545b",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -3402,7 +3256,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-29T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "cd3c3c8a72ff6f1e",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -3473,7 +3327,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2026-12-23T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "cdf0495619ec1b0a",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -3482,7 +3336,9 @@
         "language_exchange",
         "nightlife"
       ],
-      "notified": {},
+      "notified": {
+        "day_before": true
+      },
       "price": "unknown",
       "score": 6.0,
       "source": "wixevents",
@@ -3545,7 +3401,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2027-01-08T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "d2e9a00660e4e5ab",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -3566,81 +3422,6 @@
       "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
       "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-01-08-19-30-1",
       "venue": "Absinthe Underground, Shinsaibashi"
-    },
-    "d7315345eb91bb54": {
-      "address": {
-        "city": "Osaka",
-        "country": "JP",
-        "countryFullname": "Japan",
-        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
-        "geocode": {
-          "latitude": 34.6797932,
-          "longitude": 135.5037083
-        },
-        "postalCode": "541-0057",
-        "streetAddress": {
-          "apt": "7",
-          "name": "2-chōme",
-          "number": "6"
-        },
-        "subdivision": "27",
-        "subdivisions": [
-          {
-            "code": "27",
-            "name": "Osaka",
-            "type": 1
-          },
-          {
-            "code": "Osaka",
-            "name": "Osaka",
-            "type": 3
-          },
-          {
-            "code": "Chuo Ward",
-            "name": "Chuo Ward",
-            "type": 4
-          },
-          {
-            "code": "2-chōme",
-            "name": "2-chōme",
-            "type": 5
-          },
-          {
-            "code": "JP",
-            "name": "Japan",
-            "type": 6
-          }
-        ]
-      },
-      "attendee_count": 0,
-      "category": "language_exchange",
-      "contact": "",
-      "description": "Christmas is coming! 🎄🎅\nLooking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
-      "end_dt": "2026-12-19T13:00:00+00:00",
-      "first_seen": "2026-12-19T08:41:29.024587",
-      "id": "d7315345eb91bb54",
-      "lat": 34.6797932,
-      "lng": 135.5037083,
-      "major": false,
-      "matched": [
-        "language_exchange",
-        "nightlife"
-      ],
-      "notified": {
-        "day_before": true,
-        "intraday": true
-      },
-      "price": "unknown",
-      "score": 6.0,
-      "source": "wixevents",
-      "start_dt": "2026-12-19T10:30:00+00:00",
-      "tags": [
-        "wixevents",
-        "international"
-      ],
-      "title": "🎄 Osaka Christmas International Party in Honmachi 🌏 FreeSweets🍫 大阪 国際交流パーティー 本町 🎅",
-      "url": "https://www.welcometokyoevents.com/events/osaka-christmas-international-party-in-honmachi-freesweets-da-ban-guo-ji-jiao-liupati-ben-ting-2026-12-19-19-30",
-      "venue": "Minori de Bar (1F), Osaka Honmachi"
     },
     "e7bd9a49607dbbd2": {
       "address": {
@@ -3691,7 +3472,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-14T12:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "e7bd9a49607dbbd2",
       "lat": 34.7067461,
       "lng": 135.4960837,
@@ -3762,7 +3543,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-26T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "f16b96e97cfd75b0",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -3834,7 +3615,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-27T17:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "f8aef41f2e21e6cb",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -3906,7 +3687,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2026-12-29T13:00:00+00:00",
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "fe32a685c0f7af20",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -3935,7 +3716,7 @@
       "contact": "",
       "description": "ReCase will pick up your luggage from hotels and homes in Japan, and upcycle it for reuse to help reduce waste",
       "end_dt": null,
-      "first_seen": "2026-12-21T09:38:28.159799",
+      "first_seen": "2026-12-21T19:27:44.290252",
       "id": "ffdde645fe4a4be6",
       "lat": null,
       "lng": null,
@@ -3961,9 +3742,9 @@
   },
   "geocode_cache": {},
   "going": {},
-  "last_collect_utc": "2026-12-21T18:38:23.615986+09:00",
+  "last_collect_utc": "2026-12-22T04:27:42.039346+09:00",
   "last_digest_date": "2026-12-21",
-  "last_run_utc": "2026-12-21T09:38:28.185145",
+  "last_run_utc": "2026-12-21T19:27:44.322911",
   "telegram_offset": 553063842,
   "version": 1
 }
