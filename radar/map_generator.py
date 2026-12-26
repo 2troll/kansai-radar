@@ -131,6 +131,8 @@ _TEMPLATE = """<!DOCTYPE html>
     .popup-title {{ font-size: 15px; font-weight: 600; }}
     .popup-row {{ margin-top: 3px; font-size: 13px; }}
   </style>
+<style data-toque="kansai-radar">a,button,[role=button],summary{{-webkit-tap-highlight-color:transparent;touch-action:manipulation}}@media (max-width:720px){{.btn,.btn2,.btn-sec,.mr-btn{{min-height:44px}}}}@media (prefers-reduced-motion:no-preference){{@view-transition{{navigation:auto}}@keyframes tq-v{{to{{opacity:0;transform:scale(1.08)}}}}@keyframes tq-n{{from{{opacity:0;transform:scale(.94)}}}}::view-transition-old(root){{animation:tq-v .3s ease both}}::view-transition-new(root){{animation:tq-n .36s cubic-bezier(.2,.7,.2,1) both;mix-blend-mode:normal}}}}</style>
+<script src="./toque.js" data-e="anillo" defer></script>
 </head>
 <body>
   <div class="banner">🛰 <b>{title}</b> — {count} events · updated {generated}</div>
