@@ -7,7 +7,7 @@
       "contact": "",
       "description": "Summer comes early with three fireworks happening back to back – one even has an extra drone show. Here are the details",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "019bff1f6a8370f2",
       "lat": null,
       "lng": null,
@@ -29,6 +29,78 @@
       "title": "Osaka kicks off 2026 fireworks season with three shows in one June weekend",
       "url": "https://www.timeout.com/osaka/news/osaka-kicks-off-2026-fireworks-season-with-three-shows-in-one-june-weekend-051126",
       "venue": ""
+    },
+    "05fb3af80f3c6a8e": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
+        "geocode": {
+          "latitude": 34.6797932,
+          "longitude": 135.5037083
+        },
+        "postalCode": "541-0057",
+        "streetAddress": {
+          "apt": "7",
+          "name": "2-chōme",
+          "number": "6"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Chuo Ward",
+            "name": "Chuo Ward",
+            "type": 4
+          },
+          {
+            "code": "2-chōme",
+            "name": "2-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
+      "end_dt": "2027-01-16T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "05fb3af80f3c6a8e",
+      "lat": 34.6797932,
+      "lng": 135.5037083,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-16T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-01-16-19-30-2",
+      "venue": "Minori de Bar (1F), Osaka Honmachi"
     },
     "0e353dc3c3994043": {
       "address": {
@@ -80,7 +152,7 @@
       "contact": "",
       "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
       "end_dt": "2027-01-10T12:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "0e353dc3c3994043",
       "lat": 34.989762,
       "lng": 135.7648748,
@@ -109,7 +181,7 @@
       "contact": "",
       "description": "Enjoy Kyoto's iconic summer float parades in comfort: seats from ¥6,000, with upper tiers offering English live commentary",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "0e983401d6ac2cbe",
       "lat": null,
       "lng": null,
@@ -131,6 +203,77 @@
       "title": "Paid seats for the 2026 Kyoto Gion Festival processions are now on sale",
       "url": "https://www.timeout.com/osaka/news/paid-seats-for-kyoto-gion-festival-processions-now-on-sale-060326",
       "venue": ""
+    },
+    "15517d2c56629762": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 1-chōme−9−１６ 大京心斎橋第２ビル ２F",
+        "geocode": {
+          "latitude": 34.672888,
+          "longitude": 135.4985705
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-02-03T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "15517d2c56629762",
+      "lat": 34.672888,
+      "lng": 135.4985705,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-03T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🏯 Osaka Solo Friendly International Party - Meet & Chat 🍻 大阪 国際交流会 in 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-international-party-meet-chat-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2027-02-03-19-30-2",
+      "venue": "Cafe Dining Safari, Shinsaibashi"
     },
     "15b705c769bcfb9c": {
       "address": {
@@ -206,6 +349,77 @@
       "title": "🍻OSAKA Voyager🍸ALL U CAN DRINK🍺Hang out Night Club Friending Meetup Osaka 大阪 友達作り",
       "url": "https://www.welcometokyoevents.com/events/osaka-voyager-all-u-can-drink-hang-out-night-club-friending-meetup-osaka-da-ban-you-da-zuori-2026-12-30-22-30",
       "venue": "Osaka Voyager Stand ボヤジャースタンド"
+    },
+    "20c2bafb814f52e4": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 1-chōme−9−１６ 大京心斎橋第２ビル ２F",
+        "geocode": {
+          "latitude": 34.672888,
+          "longitude": 135.4985705
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-01-27T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "20c2bafb814f52e4",
+      "lat": 34.672888,
+      "lng": 135.4985705,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-27T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🏯 Osaka Solo Friendly International Party - Meet & Chat 🍻 大阪 国際交流会 in 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-international-party-meet-chat-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2027-01-27-19-30-2",
+      "venue": "Cafe Dining Safari, Shinsaibashi"
     },
     "2579ba646268676c": {
       "address": {
@@ -330,7 +544,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-04T12:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "296c0f96eb4855de",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -425,6 +639,76 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-bonenkai-international-party-freechoco-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2026-12-30-19-30",
       "venue": "Cafe Dining Safari, Shinsaibashi"
     },
+    "2a525c71d7b862f5": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-01T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "2a525c71d7b862f5",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-01T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-01-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
     "2d5b572c883ea66a": {
       "address": {
         "city": "Osaka",
@@ -499,6 +783,429 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-new-year-2027-countdown-party-free-chocolate-meetup-honmachi-barkauntodaupati",
       "venue": "Minori de Baru"
     },
+    "2f16c1987eeb4395": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-19T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "2f16c1987eeb4395",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-19T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-19-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
+    "3143d3637d1b2206": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-01-31T11:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "3143d3637d1b2206",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-31T09:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🌏Osaka International Meetup in Umeda🍸 Solo Friendly & Mingle  国際交流イベント 大阪 梅田",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-meetup-in-umeda-solo-friendly-mingle-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-01-31-18-00-1",
+      "venue": "HUB Umeda Chayamachi branch"
+    },
+    "406f30eb0b857cf4": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
+        "geocode": {
+          "latitude": 34.9899106,
+          "longitude": 135.7649115
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
+      "end_dt": "2027-02-13T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "406f30eb0b857cf4",
+      "lat": 34.9899106,
+      "lng": 135.7649115,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-13T09:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍹 Kyoto Solo Friendly International Party - Meet & Chat 🍻 関西 国際交流会 in 京都",
+      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-02-13-18-30",
+      "venue": "Kyoto Cheeky Pub House"
+    },
+    "42302399839fe33e": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0012 Osaka, Kita Ward, Shibata, 2-chōme−5−１２ 長岡ビル",
+        "geocode": {
+          "latitude": 34.7067461,
+          "longitude": 135.4960837
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-11T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "42302399839fe33e",
+      "lat": 34.7067461,
+      "lng": 135.4960837,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-11T10:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-11-19-00",
+      "venue": "Cafenne, Umeda"
+    },
+    "454b36e60dc89b06": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-02T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "454b36e60dc89b06",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-02T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-02-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
+    "47f8dc02bd4370a0": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
+        "geocode": {
+          "latitude": 34.6797932,
+          "longitude": 135.5037083
+        },
+        "postalCode": "541-0057",
+        "streetAddress": {
+          "apt": "7",
+          "name": "2-chōme",
+          "number": "6"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Chuo Ward",
+            "name": "Chuo Ward",
+            "type": 4
+          },
+          {
+            "code": "2-chōme",
+            "name": "2-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
+      "end_dt": "2027-01-23T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "47f8dc02bd4370a0",
+      "lat": 34.6797932,
+      "lng": 135.5037083,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-23T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-01-23-19-30-2",
+      "venue": "Minori de Bar (1F), Osaka Honmachi"
+    },
     "486a6b8c3731fc23": {
       "address": {
         "city": "渋谷区",
@@ -548,7 +1255,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-13T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "486a6b8c3731fc23",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -577,7 +1284,7 @@
       "contact": "",
       "description": "Skip the crowds and the waiting – get the best views of the thrilling procession this September with seats from ¥3,300",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "4a856dcaa08f9ec3",
       "lat": null,
       "lng": null,
@@ -599,6 +1306,76 @@
       "title": "Enjoy Osaka’s Kishiwada Danjiri Festival stress-free with paid seating",
       "url": "https://www.timeout.com/osaka/news/enjoy-osakas-kishiwada-danjiri-festival-stress-free-with-paid-seating-070626",
       "venue": ""
+    },
+    "52d64227e8cff396": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-09T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "52d64227e8cff396",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-09T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-09-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
     },
     "559baf72ff3156a0": {
       "address": {
@@ -650,7 +1427,7 @@
       "contact": "",
       "description": "Looking for a fun international party in Osaka to celebrate the New Year and meet people from around the world? 🇯🇵🌏\nJoin our International Exchange Party, a friendly and relaxed meetup where you can connect, have fun, and make new friends — solo attendees welcome!",
       "end_dt": "2027-01-02T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "559baf72ff3156a0",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -659,7 +1436,9 @@
         "language_exchange",
         "nightlife"
       ],
-      "notified": {},
+      "notified": {
+        "day_before": true
+      },
       "price": "unknown",
       "score": 6.0,
       "source": "wixevents",
@@ -679,7 +1458,7 @@
       "contact": "",
       "description": "Umeda Yukata Festival runs for three weeks in July, but don’t miss the street party at Umekita Plaza on July 10 and 11",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "55ceb1cf6d8bb36f",
       "lat": null,
       "lng": null,
@@ -822,7 +1601,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-05T12:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "5db946f862dff06c",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -892,7 +1671,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-12T12:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "64ec475db2a66862",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -920,7 +1699,7 @@
       "contact": "",
       "description": "The newly increased accommodation tax in Kyoto went into effect on March 1, making it the highest tourist tax in Japan",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "6b3f2f627822f165",
       "lat": null,
       "lng": null,
@@ -950,7 +1729,7 @@
       "contact": "",
       "description": "What’s on in Kyoto this year: geisha dance festival, immersive art in a plum garden, rare temple openings, exhibitions and more",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "6c1b9f13ced07689",
       "lat": null,
       "lng": null,
@@ -972,6 +1751,77 @@
       "title": "8 best art and cultural events to look forward to in Kyoto in 2026",
       "url": "https://www.timeout.com/osaka/things-to-do/best-art-and-cultural-events-in-kyoto-to-look-forward-to-in-2026",
       "venue": ""
+    },
+    "6c54d54be9b73871": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 1-chōme−9−１６ 大京心斎橋第２ビル ２F",
+        "geocode": {
+          "latitude": 34.672888,
+          "longitude": 135.4985705
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-01-20T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "6c54d54be9b73871",
+      "lat": 34.672888,
+      "lng": 135.4985705,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-20T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🏯 Osaka Solo Friendly International Party - Meet & Chat 🍻 大阪 国際交流会 in 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-international-party-meet-chat-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2027-01-20-19-30-2",
+      "venue": "Cafe Dining Safari, Shinsaibashi"
     },
     "6d95f458b318f6bf": {
       "address": {
@@ -1023,7 +1873,7 @@
       "contact": "",
       "description": "Join our Osaka Make Friends Party — a friendly and relaxed meetup where locals, travelers, expats, and working holiday participants come together to chat, have fun, and make new friends! 🍻",
       "end_dt": "2027-01-11T11:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "6d95f458b318f6bf",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -1045,6 +1895,218 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-international-party-270111",
       "venue": "HUB Umeda Chayamachi store"
     },
+    "6e0c3b9a152b1e01": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "Japan, 〒550-0014 Osaka, Nishi Ward, Kitahorie, 1-chōme−2−２７ B1",
+        "geocode": {
+          "latitude": 34.67344990000001,
+          "longitude": 135.4971506
+        },
+        "postalCode": "550-0014",
+        "streetAddress": {
+          "apt": "B1",
+          "name": "1-chōme",
+          "number": "2"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Nishi Ward",
+            "name": "Nishi Ward",
+            "type": 4
+          },
+          {
+            "code": "1-chōme",
+            "name": "1-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
+      "end_dt": "2027-01-22T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "6e0c3b9a152b1e01",
+      "lat": 34.67344990000001,
+      "lng": 135.4971506,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-22T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-01-22-19-30-1",
+      "venue": "Absinthe Underground, Shinsaibashi"
+    },
+    "73eac318dc3a8acc": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-02-07T11:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "73eac318dc3a8acc",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-07T09:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🌏Osaka International Meetup in Umeda🍸 Solo Friendly & Mingle  国際交流イベント 大阪 梅田",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-meetup-in-umeda-solo-friendly-mingle-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-02-07-18-00-1",
+      "venue": "HUB Umeda Chayamachi branch"
+    },
+    "768f606eed810bbd": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-26T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "768f606eed810bbd",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-26T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-26-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
     "772e32320749e51b": {
       "address": "",
       "attendee_count": 0,
@@ -1052,7 +2114,7 @@
       "contact": "",
       "description": "From global icons to boundary-pushing newcomers, this year’s edition turns the idea of the ‘edge’ into something vividly, urgently human",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "772e32320749e51b",
       "lat": null,
       "lng": null,
@@ -1074,6 +2136,78 @@
       "title": "Kyotographie 2026 review: 8 reasons why Kyoto’s photography festival still sets the pace",
       "url": "https://www.timeout.com/osaka/news/kyotographie-2026-review-8-reasons-why-kyotos-photography-festival-still-sets-the-pace-042226",
       "venue": ""
+    },
+    "8296d346e2e9eef2": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
+        "geocode": {
+          "latitude": 34.6797932,
+          "longitude": 135.5037083
+        },
+        "postalCode": "541-0057",
+        "streetAddress": {
+          "apt": "7",
+          "name": "2-chōme",
+          "number": "6"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Chuo Ward",
+            "name": "Chuo Ward",
+            "type": 4
+          },
+          {
+            "code": "2-chōme",
+            "name": "2-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
+      "end_dt": "2027-01-30T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "8296d346e2e9eef2",
+      "lat": 34.6797932,
+      "lng": 135.5037083,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-30T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-01-30-19-30-2",
+      "venue": "Minori de Bar (1F), Osaka Honmachi"
     },
     "851d0b0be25e8af8": {
       "address": {
@@ -1195,7 +2329,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
       "end_dt": "2027-01-09T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "88302be51e4d44cc",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -1336,7 +2470,7 @@
       "contact": "",
       "description": "🥂 Kyoto Year 2027 International Meetup for Solo Attendees 🎉\nLooking for a fun place in Kyoto to celebrate the start of the new year and meet new people? Let's wrap up the year with good vibes, great conversations, and new connections!",
       "end_dt": "2027-01-03T10:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "936ae2944f83ae9e",
       "lat": 34.9899106,
       "lng": 135.7649115,
@@ -1357,6 +2491,219 @@
       "title": "Kyoto 🍻 Year 2027 Solo Friendly International Party 🎍 FreeSweets🍫 関西 国際交流会 in 京都",
       "url": "https://www.welcometokyoevents.com/events/kyoto-year-2027-solo-friendly-international-party-freesweets-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou",
       "venue": "Cheeky Pub House, Kyoto"
+    },
+    "9b77e23fbdef3c99": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 1-chōme−9−１６ 大京心斎橋第２ビル ２F",
+        "geocode": {
+          "latitude": 34.672888,
+          "longitude": 135.4985705
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-02-10T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "9b77e23fbdef3c99",
+      "lat": 34.672888,
+      "lng": 135.4985705,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-10T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🏯 Osaka Solo Friendly International Party - Meet & Chat 🍻 大阪 国際交流会 in 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-international-party-meet-chat-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2027-02-10-19-30-2",
+      "venue": "Cafe Dining Safari, Shinsaibashi"
+    },
+    "9c7d16535d5059a5": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0012 Osaka, Kita Ward, Shibata, 2-chōme−5−１２ 長岡ビル",
+        "geocode": {
+          "latitude": 34.7067461,
+          "longitude": 135.4960837
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-21T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "9c7d16535d5059a5",
+      "lat": 34.7067461,
+      "lng": 135.4960837,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-21T10:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-21-19-00",
+      "venue": "Cafenne, Umeda"
+    },
+    "a09d1e795a241a17": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
+        "geocode": {
+          "latitude": 34.6797932,
+          "longitude": 135.5037083
+        },
+        "postalCode": "541-0057",
+        "streetAddress": {
+          "apt": "7",
+          "name": "2-chōme",
+          "number": "6"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Chuo Ward",
+            "name": "Chuo Ward",
+            "type": 4
+          },
+          {
+            "code": "2-chōme",
+            "name": "2-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
+      "end_dt": "2027-02-13T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "a09d1e795a241a17",
+      "lat": 34.6797932,
+      "lng": 135.5037083,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-13T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-02-13-19-30-2",
+      "venue": "Minori de Bar (1F), Osaka Honmachi"
     },
     "a3c6612afdb334df": {
       "address": {
@@ -1407,7 +2754,7 @@
       "contact": "",
       "description": "Looking for a fun and relaxed international meetup in Osaka to kick off the New Year?\nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks.",
       "end_dt": "2027-01-03T11:30:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "a3c6612afdb334df",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
@@ -1478,7 +2825,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-07T12:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "a6b6f4d0f0c318b2",
       "lat": 34.7067461,
       "lng": 135.4960837,
@@ -1549,7 +2896,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2027-01-15T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "aab03806eca964c5",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -1645,6 +2992,149 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-01-01-19-30-1",
       "venue": "Absinthe Underground, Shinsaibashi"
     },
+    "b0ccfaf6e53f8c7a": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
+        "geocode": {
+          "latitude": 34.9899106,
+          "longitude": 135.7649115
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
+      "end_dt": "2027-02-06T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "b0ccfaf6e53f8c7a",
+      "lat": 34.9899106,
+      "lng": 135.7649115,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-06T09:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍹 Kyoto Solo Friendly International Party - Meet & Chat 🍻 関西 国際交流会 in 京都",
+      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-02-06-18-30",
+      "venue": "Kyoto Cheeky Pub House"
+    },
+    "b12b67ff4d5aa46d": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "Japan, 〒550-0014 Osaka, Nishi Ward, Kitahorie, 1-chōme−2−２７ B1",
+        "geocode": {
+          "latitude": 34.67344990000001,
+          "longitude": 135.4971506
+        },
+        "postalCode": "550-0014",
+        "streetAddress": {
+          "apt": "B1",
+          "name": "1-chōme",
+          "number": "2"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Nishi Ward",
+            "name": "Nishi Ward",
+            "type": 4
+          },
+          {
+            "code": "1-chōme",
+            "name": "1-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
+      "end_dt": "2027-02-05T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "b12b67ff4d5aa46d",
+      "lat": 34.67344990000001,
+      "lng": 135.4971506,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-05T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-02-05-19-30-1",
+      "venue": "Absinthe Underground, Shinsaibashi"
+    },
     "b3b18cf2cd594ee7": {
       "address": "",
       "attendee_count": 0,
@@ -1652,7 +3142,7 @@
       "contact": "",
       "description": "The vibrant colours along this iconic spring hiking trail will reach peak bloom from late April through Golden Week 2026",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "b3b18cf2cd594ee7",
       "lat": null,
       "lng": null,
@@ -1725,7 +3215,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-10T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "b5ac6b60e0a5aab2",
       "lat": 34.6797932,
       "lng": 135.5037083,
@@ -1819,6 +3309,217 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-solo-friendly-international-party-meet-chat-da-ban-guo-ji-jiao-liu-hui-in-xin-zhai-qiao-2026-12-30-19-30-2",
       "venue": "Cafe Dining Safari, Shinsaibashi"
     },
+    "ba4d18977b89af41": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-01-17T11:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "ba4d18977b89af41",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-17T09:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🌏Osaka International Meetup in Umeda🍸 Solo Friendly & Mingle  国際交流イベント 大阪 梅田",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-meetup-in-umeda-solo-friendly-mingle-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-01-17-18-00-1",
+      "venue": "HUB Umeda Chayamachi branch"
+    },
+    "bad642aa67c9b68e": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
+        "geocode": {
+          "latitude": 34.9899106,
+          "longitude": 135.7649115
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
+      "end_dt": "2027-01-30T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "bad642aa67c9b68e",
+      "lat": 34.9899106,
+      "lng": 135.7649115,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-30T09:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍹 Kyoto Solo Friendly International Party - Meet & Chat 🍻 関西 国際交流会 in 京都",
+      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-01-30-18-30",
+      "venue": "Kyoto Cheeky Pub House"
+    },
+    "bb44b7352c63ccd3": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0012 Osaka, Kita Ward, Shibata, 2-chōme−5−１２ 長岡ビル",
+        "geocode": {
+          "latitude": 34.7067461,
+          "longitude": 135.4960837
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-04T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "bb44b7352c63ccd3",
+      "lat": 34.7067461,
+      "lng": 135.4960837,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-04T10:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-04-19-00",
+      "venue": "Cafenne, Umeda"
+    },
     "bd5d58c8ca92ae21": {
       "address": "",
       "attendee_count": 0,
@@ -1826,7 +3527,7 @@
       "contact": "",
       "description": "At Kyoto Kameoka Balloon Festival 2026, take a hot air balloon ride and enjoy a nighttime light-up amid cherry blossoms",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "bd5d58c8ca92ae21",
       "lat": null,
       "lng": null,
@@ -1909,7 +3610,9 @@
         "language_exchange",
         "nightlife"
       ],
-      "notified": {},
+      "notified": {
+        "day_before": true
+      },
       "price": "unknown",
       "score": 6.0,
       "source": "wixevents",
@@ -1921,6 +3624,76 @@
       "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
       "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-01-02-19-30-2",
       "venue": "Minori de Bar (1F), Osaka Honmachi"
+    },
+    "c0bb0fe6b5febe8c": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-08T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "c0bb0fe6b5febe8c",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-08T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-08-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
     },
     "c1a4c1241568a486": {
       "address": {
@@ -1971,7 +3744,7 @@
       "contact": "",
       "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
       "end_dt": "2027-01-06T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "c1a4c1241568a486",
       "lat": 34.672888,
       "lng": 135.4985705,
@@ -2043,7 +3816,7 @@
       "contact": "",
       "description": "Plz show the ticket to the reception\n🌟イベント紹介 / Event Introduction\n🎉大阪・難波のナイトクラブで開催される、国際交流パーティー！\n外国人も日本人も大歓迎！英語や他の言語を使って、気軽に楽しく会話しながら交流できます。\nドリンク片手にゲームや音楽を楽しみながら、新しい友達を作ろう！\n\nJoin our International Night Party in the heart of Osaka! 🌍\nMeet locals & internationals, enjoy fun games, unlimited drinks",
       "end_dt": "2026-12-31T17:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "c2120ab4e1a4545b",
       "lat": 34.6685723,
       "lng": 135.4992319,
@@ -2067,7 +3840,78 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-voyager-all-u-can-drink-hang-out-night-club-friending-meetup-osaka-da-ban-you-da-zuori-2026-12-31-22-30",
       "venue": "Osaka Voyager Stand ボヤジャースタンド"
     },
-    "cb7e7084481d04c5": {
+    "c4501048bf247c8b": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
+        "geocode": {
+          "latitude": 34.9899106,
+          "longitude": 135.7649115
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
+      "end_dt": "2027-01-23T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "c4501048bf247c8b",
+      "lat": 34.9899106,
+      "lng": 135.7649115,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-23T09:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍹 Kyoto Solo Friendly International Party - Meet & Chat 🍻 関西 国際交流会 in 京都",
+      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-01-23-18-30",
+      "venue": "Kyoto Cheeky Pub House"
+    },
+    "c9d1f39cc41f7f17": {
       "address": {
         "city": "渋谷区",
         "country": "JP",
@@ -2114,30 +3958,28 @@
       "attendee_count": 0,
       "category": "language_exchange",
       "contact": "",
-      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
-      "end_dt": "2026-12-29T12:30:00+00:00",
-      "first_seen": "2026-12-06T08:09:00.971537",
-      "id": "cb7e7084481d04c5",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-01-24T11:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "c9d1f39cc41f7f17",
       "lat": 34.70622640000001,
       "lng": 135.4989557,
       "major": false,
       "matched": [
         "language_exchange"
       ],
-      "notified": {
-        "day_before": true
-      },
+      "notified": {},
       "price": "unknown",
       "score": 4.0,
       "source": "wixevents",
-      "start_dt": "2026-12-29T10:30:00+00:00",
+      "start_dt": "2027-01-24T09:00:00+00:00",
       "tags": [
         "wixevents",
         "international"
       ],
-      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
-      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2026-12-29-19-30",
-      "venue": "HUB Umeda Chayamachi store, Umeda"
+      "title": "🌏Osaka International Meetup in Umeda🍸 Solo Friendly & Mingle  国際交流イベント 大阪 梅田",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-meetup-in-umeda-solo-friendly-mingle-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-01-24-18-00-1",
+      "venue": "HUB Umeda Chayamachi branch"
     },
     "cd3c3c8a72ff6f1e": {
       "address": {
@@ -2214,6 +4056,148 @@
       "url": "https://www.welcometokyoevents.com/events/osaka-voyager-all-u-can-drink-hang-out-night-club-friending-meetup-osaka-da-ban-you-da-zuori-2026-12-29-22-30",
       "venue": "Osaka Voyager Stand ボヤジャースタンド"
     },
+    "d0bc41703add11d0": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "Japan, 〒550-0014 Osaka, Nishi Ward, Kitahorie, 1-chōme−2−２７ B1",
+        "geocode": {
+          "latitude": 34.67344990000001,
+          "longitude": 135.4971506
+        },
+        "postalCode": "550-0014",
+        "streetAddress": {
+          "apt": "B1",
+          "name": "1-chōme",
+          "number": "2"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Nishi Ward",
+            "name": "Nishi Ward",
+            "type": 4
+          },
+          {
+            "code": "1-chōme",
+            "name": "1-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
+      "end_dt": "2027-01-29T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "d0bc41703add11d0",
+      "lat": 34.67344990000001,
+      "lng": 135.4971506,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-29T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-01-29-19-30-1",
+      "venue": "Absinthe Underground, Shinsaibashi"
+    },
+    "d1d7ad972fa3c296": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Osaka International Meetup – Solo Attendees Welcome! \nThis event is perfect for solo attendees, expats, and locals. Even if you’re coming alone, you’ll feel comfortable meeting new people, enjoying friendly conversations, and making friends over drinks in a welcoming social atmosphere.",
+      "end_dt": "2027-02-14T11:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "d1d7ad972fa3c296",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-14T09:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🌏Osaka International Meetup in Umeda🍸 Solo Friendly & Mingle  国際交流イベント 大阪 梅田",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-meetup-in-umeda-solo-friendly-mingle-guo-ji-jiao-liuibento-da-ban-mei-tian-2027-02-14-18-00-1",
+      "venue": "HUB Umeda Chayamachi branch"
+    },
     "d2e9a00660e4e5ab": {
       "address": {
         "city": "Osaka",
@@ -2264,7 +4248,7 @@
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
       "end_dt": "2027-01-08T13:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "d2e9a00660e4e5ab",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
@@ -2285,6 +4269,147 @@
       "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
       "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-01-08-19-30-1",
       "venue": "Absinthe Underground, Shinsaibashi"
+    },
+    "dc17dab040fbb100": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-02-15T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "dc17dab040fbb100",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-15T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-02-15-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
+    "e69c1a13b10b1f90": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒600-8142 Kyoto, Shimogyo Ward, Nayachō, ４１８ 1階",
+        "geocode": {
+          "latitude": 34.9899106,
+          "longitude": 135.7649115
+        },
+        "postalCode": "150-0041",
+        "streetAddress": {
+          "apt": "",
+          "name": "２丁目",
+          "number": "１"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "２丁目",
+            "name": "２丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
+      "end_dt": "2027-01-16T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "e69c1a13b10b1f90",
+      "lat": 34.9899106,
+      "lng": 135.7649115,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-16T09:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🍹 Kyoto Solo Friendly International Party - Meet & Chat 🍻 関西 国際交流会 in 京都",
+      "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-01-16-18-30",
+      "venue": "Kyoto Cheeky Pub House"
     },
     "e7bd9a49607dbbd2": {
       "address": {
@@ -2335,7 +4460,7 @@
       "contact": "",
       "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
       "end_dt": "2027-01-14T12:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "e7bd9a49607dbbd2",
       "lat": 34.7067461,
       "lng": 135.4960837,
@@ -2405,7 +4530,7 @@
       "contact": "",
       "description": "Join our relaxed international exchange event in Kyoto! 🌏 Perfect for solo attendees to easily make new friends in a friendly atmosphere. Connect with locals and travelers, enjoy fun conversations, games, and drinks.",
       "end_dt": "2027-01-09T12:00:00+00:00",
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "e7cf956a0c49d426",
       "lat": 34.9899106,
       "lng": 135.7649115,
@@ -2427,7 +4552,217 @@
       "url": "https://www.welcometokyoevents.com/events/kyoto-solo-friendly-international-party-meet-chat-guan-xi-guo-ji-jiao-liu-hui-in-jing-dou-2027-01-09-18-30",
       "venue": "Kyoto Cheeky Pub House"
     },
-    "fe32a685c0f7af20": {
+    "e83b7adb0989968b": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-25T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "e83b7adb0989968b",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-25T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-25-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
+    "f40122bc61c49a06": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0012 Osaka, Kita Ward, Shibata, 2-chōme−5−１２ 長岡ビル",
+        "geocode": {
+          "latitude": 34.7067461,
+          "longitude": 135.4960837
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-28T12:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "f40122bc61c49a06",
+      "lat": 34.7067461,
+      "lng": 135.4960837,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-28T10:00:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-28-19-00",
+      "venue": "Cafenne, Umeda"
+    },
+    "f927224542406b57": {
+      "address": {
+        "city": "渋谷区",
+        "country": "JP",
+        "countryFullname": "日本",
+        "formattedAddress": "Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 3−４ ２Ｆ",
+        "geocode": {
+          "latitude": 34.70622640000001,
+          "longitude": 135.4989557
+        },
+        "postalCode": "150-0043",
+        "streetAddress": {
+          "apt": "3f",
+          "name": "１丁目",
+          "number": "３"
+        },
+        "subdivisions": [
+          {
+            "code": "東京都",
+            "name": "東京都",
+            "type": 1
+          },
+          {
+            "code": "渋谷区",
+            "name": "渋谷区",
+            "type": 3
+          },
+          {
+            "code": "",
+            "name": "",
+            "type": 4
+          },
+          {
+            "code": "１丁目",
+            "name": "１丁目",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "日本",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Let's speak English or Japanese more easily!🇺🇸🇬🇧😀🇯🇵\nIs there a place where you can speak the Japanese you have learned? Would you like to learn more Japanese? Would you like to have fun conversations over a few drinks? \nYou're more than welcome to come in by yourself🙌",
+      "end_dt": "2027-01-18T12:30:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "f927224542406b57",
+      "lat": 34.70622640000001,
+      "lng": 135.4989557,
+      "major": false,
+      "matched": [
+        "language_exchange"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 4.0,
+      "source": "wixevents",
+      "start_dt": "2027-01-18T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "Osaka Language Exchange (English & Nihongo) at Umeda 英語＆日本語 国際交流イベント 大阪",
+      "url": "https://www.welcometokyoevents.com/events/osaka-language-exchange-english-nihongo-at-umeda-ying-yu-ri-ben-yu-guo-ji-jiao-liuibento-da-ban-2027-01-18-19-30",
+      "venue": "HUB Umeda Chayamachi store, Umeda"
+    },
+    "fcc99e49f2b0a9e5": {
       "address": {
         "city": "Osaka",
         "country": "JP",
@@ -2476,9 +4811,9 @@
       "category": "language_exchange",
       "contact": "",
       "description": "Looking for an international party in Osaka?\nJoin our Mingle & Social event in Shinsaibashi — a fun, English-friendly meetup for locals and travelers in their 20s and 30s. Meet new people, enjoy drinks, play games, and connect with others!",
-      "end_dt": "2026-12-29T13:00:00+00:00",
-      "first_seen": "2026-12-29T10:55:35.254280",
-      "id": "fe32a685c0f7af20",
+      "end_dt": "2027-02-12T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "fcc99e49f2b0a9e5",
       "lat": 34.67344990000001,
       "lng": 135.4971506,
       "major": false,
@@ -2486,20 +4821,90 @@
         "language_exchange",
         "nightlife"
       ],
-      "notified": {
-        "day_before": true
-      },
+      "notified": {},
       "price": "unknown",
       "score": 6.0,
       "source": "wixevents",
-      "start_dt": "2026-12-29T10:30:00+00:00",
+      "start_dt": "2027-02-12T10:30:00+00:00",
       "tags": [
         "wixevents",
         "international"
       ],
-      "title": "🎇Year end Party🍾💓20's30's Make Friends Osaka International Meetup Osaka国際交流会",
-      "url": "https://www.welcometokyoevents.com/events/year-end-party-20s30s-make-friends-osaka-international-meetup-osaka-guo-ji-jiao-liu-hui",
+      "title": "🍻 Osaka 20s & 30s International Party in Shinsaibashi 🤩 大阪 国際交流パーティー 心斎橋",
+      "url": "https://www.welcometokyoevents.com/events/osaka-20s-30s-international-party-in-shinsaibashi-da-ban-guo-ji-jiao-liupati-xin-zhai-qiao-2027-02-12-19-30-1",
       "venue": "Absinthe Underground, Shinsaibashi"
+    },
+    "fe25616a65a51621": {
+      "address": {
+        "city": "Osaka",
+        "country": "JP",
+        "countryFullname": "Japan",
+        "formattedAddress": "2-chōme-6-7 Kitakyūhōjimachi, Chuo Ward, Osaka, 541-0057, Japan",
+        "geocode": {
+          "latitude": 34.6797932,
+          "longitude": 135.5037083
+        },
+        "postalCode": "541-0057",
+        "streetAddress": {
+          "apt": "7",
+          "name": "2-chōme",
+          "number": "6"
+        },
+        "subdivision": "27",
+        "subdivisions": [
+          {
+            "code": "27",
+            "name": "Osaka",
+            "type": 1
+          },
+          {
+            "code": "Osaka",
+            "name": "Osaka",
+            "type": 3
+          },
+          {
+            "code": "Chuo Ward",
+            "name": "Chuo Ward",
+            "type": 4
+          },
+          {
+            "code": "2-chōme",
+            "name": "2-chōme",
+            "type": 5
+          },
+          {
+            "code": "JP",
+            "name": "Japan",
+            "type": 6
+          }
+        ]
+      },
+      "attendee_count": 0,
+      "category": "language_exchange",
+      "contact": "",
+      "description": "Looking for an international party in Osaka? Join our Shuffle & Mingle event in Honmachi. Meet locals and travelers, enjoy drinks, games, and English-friendly conversation.",
+      "end_dt": "2027-02-06T13:00:00+00:00",
+      "first_seen": "2026-12-31T16:07:06.226744",
+      "id": "fe25616a65a51621",
+      "lat": 34.6797932,
+      "lng": 135.5037083,
+      "major": false,
+      "matched": [
+        "language_exchange",
+        "nightlife"
+      ],
+      "notified": {},
+      "price": "unknown",
+      "score": 6.0,
+      "source": "wixevents",
+      "start_dt": "2027-02-06T10:30:00+00:00",
+      "tags": [
+        "wixevents",
+        "international"
+      ],
+      "title": "🎉Osaka International Party in Honmachi 🍾 Shuffle & Mingle 🌏 大阪 国際交流パーティー 本町",
+      "url": "https://www.welcometokyoevents.com/events/osaka-international-party-in-honmachi-shuffle-mingle-da-ban-guo-ji-jiao-liupati-ben-ting-2027-02-06-19-30-2",
+      "venue": "Minori de Bar (1F), Osaka Honmachi"
     },
     "ffdde645fe4a4be6": {
       "address": "",
@@ -2508,7 +4913,7 @@
       "contact": "",
       "description": "ReCase will pick up your luggage from hotels and homes in Japan, and upcycle it for reuse to help reduce waste",
       "end_dt": null,
-      "first_seen": "2026-12-31T07:56:06.484398",
+      "first_seen": "2026-12-31T16:07:06.226744",
       "id": "ffdde645fe4a4be6",
       "lat": null,
       "lng": null,
@@ -2534,9 +4939,9 @@
   },
   "geocode_cache": {},
   "going": {},
-  "last_collect_utc": "2026-12-31T16:56:04.159079+09:00",
+  "last_collect_utc": "2027-01-01T01:07:01.762108+09:00",
   "last_digest_date": "2026-12-31",
-  "last_run_utc": "2026-12-31T07:56:06.505149",
+  "last_run_utc": "2026-12-31T16:07:06.255681",
   "telegram_offset": 553063842,
   "version": 1
 }
